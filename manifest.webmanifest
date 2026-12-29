@@ -1,0 +1,18 @@
+{
+  "name": "NEXO PRO — WAKANDA GLOBAL EMPIRE",
+  "short_name": "NEXO PRO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "description": "Plataforma de comercio y gestión WGE",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

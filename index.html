@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808"><meta name="description" content="NEXO PRO — WAKANDA GLOBAL EMPIRE">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="styles.css">
+<title>NEXO PRO | WGE</title>
+</head>
+<body>
+<div id="toast" class="toast" role="status"></div>
+<header class="topbar">
+  <a class="brand" href="#" data-view="home"><img src="assets/panther.svg" alt=""><span><b>NEXO <em>PRO</em></b><small>WAKANDA GLOBAL EMPIRE</small></span></a>
+  <div class="top-actions"><button id="installBtn" class="ghost hidden">Instalar app</button><button id="authBtn" class="ghost">Ingresar</button><button id="cartBtn" class="cart-btn">Carrito <span id="cartCount">0</span></button><button id="menuBtn" class="menu-btn" aria-label="Abrir menú">☰</button></div>
+</header>
+<main>
+<section id="homeView" class="view active">
+  <div class="hero"><div class="hero-copy"><span class="eyebrow">WGE · COMERCIO DIGITAL</span><h1>Todo tu mundo.<br><span>En un solo lugar.</span></h1><p>Explora nuestros negocios, descubre productos y realiza tus pedidos desde NEXO PRO.</p><button class="gold-btn" id="exploreBtn">Explorar catálogo <b>↗</b></button></div><div class="hero-mark"><img src="assets/panther.svg" alt="Emblema WGE"><span>WGE</span></div></div>
+  <div class="section-head"><div><span class="eyebrow">EXPLORA</span><h2>Nuestros negocios</h2></div><span class="muted" id="categoryCount"></span></div>
+  <div id="categoryGrid" class="category-grid"></div>
+  <div class="section-head products-head"><div><span class="eyebrow">SELECCIÓN WGE</span><h2>Productos destacados</h2></div><button class="text-btn" id="allProductsBtn">Ver catálogo →</button></div>
+  <div id="featuredGrid" class="product-grid"></div>
+</section>
+<section id="catalogView" class="view">
+  <div class="page-heading"><button class="back-btn" data-view="home">← Inicio</button><span class="eyebrow">CATÁLOGO WGE</span><h1 id="catalogTitle">Todos los productos</h1><p class="muted">Encuentra lo que buscas.</p></div>
+  <div class="filters"><input id="searchInput" type="search" placeholder="Buscar productos…"><select id="sortSelect"><option value="featured">Destacados</option><option value="low">Precio: menor a mayor</option><option value="high">Precio: mayor a menor</option><option value="name">Nombre A–Z</option></select></div>
+  <div id="catalogGrid" class="product-grid"></div>
+</section>
+<section id="cartView" class="view">
+  <div class="page-heading"><button class="back-btn" data-view="home">← Seguir comprando</button><span class="eyebrow">TU PEDIDO</span><h1>Carrito</h1></div>
+  <div class="cart-layout"><div id="cartItems" class="cart-items"></div><aside class="summary"><h3>Resumen</h3><div class="summary-line"><span>Subtotal</span><b id="subtotal">B/. 0.00</b></div><div class="summary-line"><span>Envío</span><span>A coordinar</span></div><div class="summary-total"><span>Total</span><b id="total">B/. 0.00</b></div><button class="gold-btn full" id="checkoutBtn">Continuar al pedido</button><p class="tiny muted">El pago se coordina mediante Yappy. El pedido no se considera pagado hasta que el comercio confirme el pago.</p></aside></div>
+</section>
+<section id="ordersView" class="view">
+ <div class="page-heading"><span class="eyebrow">MI CUENTA</span><h1>Mis pedidos</h1></div><div id="customerOrders" class="panel"></div>
+</section>
+<section id="adminView" class="view">
+ <div class="admin-heading"><div><span class="eyebrow">CENTRO DE OPERACIONES</span><h1>Administración WGE</h1><p class="muted">Gestiona catálogo, categorías y pedidos.</p></div><span class="admin-pill">ADMIN</span></div>
+ <nav class="admin-tabs"><button class="tab active" data-tab="overview">Resumen</button><button class="tab" data-tab="products">Productos</button><button class="tab" data-tab="categories">Negocios</button><button class="tab" data-tab="orders">Pedidos</button></nav>
+ <div id="adminContent"></div>
+</section>
+</main>
+<footer><div class="footer-brand">NEXO <em>PRO</em> <small>WAKANDA GLOBAL EMPIRE</small></div><p>Una plataforma. Múltiples negocios.</p><small>© <span id="year"></span> WGE · Todos los derechos reservados.</small></footer>
+<div id="modalRoot"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script>
+</body></html>
